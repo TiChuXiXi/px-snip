@@ -1,0 +1,52 @@
+px-snip 1.2  |  Windows 10 and 11 x64
+
+Quick start
+  Unzip the whole portable package first. Start px-snip.exe. The portable version keeps its data in the adjacent data folder. The installer stores data in %LOCALAPPDATA%\px-snip. Run one copy at a time.
+  Use Settings > General > Language to choose English, 简体中文 or Auto. Reopen existing windows after changing languages.
+  Closing Home keeps the app in the system tray. Right-click the ghost to reopen Home, recover pins, pause shortcuts or quit.
+
+Capture
+  F1 captures an area or window. Click to select a window, drag to select an area. Hold Ctrl to target a child window. Shift+F1 starts a private capture. F4 extracts text from an area. Ctrl+F4 reads an image from the clipboard.
+  Arrow keys move a selection or object. Shift moves ten pixels. Ctrl + arrows resize an unannotated selection. C samples a color before selecting an area. A changes the sample size.
+  Enter completes a capture. Ctrl+C copies, Ctrl+S exports, E edits, O reads text, P pins, I measures pixels and Esc cancels. Choose Settings > Capture to configure the toolbar.
+  Shortcut conflicts can trigger fallbacks. Check the actual bindings in Settings > Shortcuts. Click an entry and press a combination to change it.
+  Ctrl+K in Home finds actions. Drop an image or project onto Home, use Ctrl+O to open or Ctrl+V to paste.
+
+Scrolling capture
+  Select only the scrolling content. If needed, set the top and bottom fixed heights before adding a screen. In Auto, Esc or moving outside the area pauses capture. When the target changes or a frame repeats, the existing frames are kept.
+  To add screens manually, scroll the target a little, then add one screen. Use arrow keys to adjust the last seam by one pixel. Finish in the editor to copy or export.
+
+Pins
+  F3 pins an image or text from the clipboard. Scroll to zoom at the pointer, Ctrl + scroll adjusts opacity. Double-click to edit. Choose Update pin to apply changes. Right-click for crop, flip, material and click-through.
+  Open Pins for tile, locate, pause and undo close. Physics is optional. Inertia, collisions and gravity work on the current display. L locks a pin in place. Hold Alt to skip edge snapping.
+  With physics enabled, drag a corner and release to throw. Pause before release to set a pin down. Shift-drag resizes. Press Space to stop motion, 0 to reset size or O to recognize text. Double-click a folded pin to unfold it.
+  Labs offers shake to fold and fling to close. Private pins cannot be flung away or recovered. Reopen keeps up to eight regular pins in memory with a combined 128 MiB pixel limit.
+
+Editing and export
+  Scroll to zoom. Middle-drag to pan. Ctrl+A selects objects, Ctrl+D duplicates, Ctrl+Z undoes and Ctrl+Y redoes. Save a .pxsnip project to keep editable layers. Rotation, flipping, padding and image scaling update object coordinates. Cropping keeps intersecting annotations. These changes bake active background effects into the new base image.
+  Ctrl+K searches drawing tools. Ctrl-click to select multiple objects. Alt-drag an object to duplicate it. Hold Shift on a handle to constrain rotation or aspect ratio. Drag a curve node to change its shape.
+  Ctrl+G groups, Ctrl+Shift+G ungroups. Ctrl+[ and Ctrl+] move a layer. Hold Shift as well to move to the back or front. Ctrl+Shift+C copies regular objects inside the app. Ctrl+V pastes into another project.
+  Guide markers combine a numbered callout with a spotlight. Move a bubble without moving its anchor. Use More to build multi-page guides, export a GIF, or preview redaction.
+  Export supports PNG, JPEG, WebP, BMP and JPEG XL. WebP and JXL default to lossless with optional quality controls in lossy mode. You can reopen JXL here. Batch export previews name conflicts. Canceling leaves completed files in place.
+  To share a tutorial, use HTML, Markdown, Word or PDF. The Markdown viewer must support embedded data images. PDF pages contain rendered artwork. Share a flattened image when you do not want to include the underlying project.
+
+Offline text and measurement
+  Use installed Windows recognition languages or choose the mixed Chinese and English mode when available. Recognition scale can affect accuracy. Zooming the left image with the wheel changes the view only.
+  Select a line on the left to edit it. Ctrl-click to toggle lines, Shift-click to select a range or double-click to copy. Orange indicates low confidence when reported by the engine. Check names, code, digits and links carefully.
+  After merging paragraphs, restore lines to return to the most recent line-by-line corrections. Ctrl+Z undoes a text edit. Saving corrections to a history entry requires OCR indexing.
+  Settings > About > Models accepts original tessdata_fast 4.1.0 files named eng.traineddata, chi_sim.traineddata or chi_tra.traineddata. Downloads require confirmation. Text recognition runs locally.
+  Ctrl+Shift+P picks the composited screen color. In a selection, press I for rulers, angles and desktop coordinates. Gradient direction and corner radii are estimates.
+
+Viewfinder cat
+  Run px-snip.exe --preview-cat for a standalone preview without tray, shortcuts or history. Use Left and Right or Play all to browse the poses.
+  In Settings > Labs, choose Preview to try the poses before enabling the companion. Stroke the forehead, choose Yarn and tap the ball. The camera pose is a demonstration. Double-clicking the actual desktop cat starts a capture.
+  Click the cat to play, drag to move or right-click for actions, size, mute, hide and disable. The cat holds a drawn landscape. It never displays your screenshot.
+  Local statistics, achievement alerts and the companion are off by default. Resetting achievement progress keeps annual totals. Clearing statistics leaves history intact.
+
+Privacy and storage
+  Private captures skip history, automatic saving, indexing, statistics and pin recovery. System clipboard, files you explicitly save and copies in other apps may persist.
+  Blur and pixelation are cosmetic. Use opaque redaction and inspect the flattened export before sharing. Editable projects and previous history may contain original pixels.
+  Regular history defaults to 90 days and 1 GiB. Favorites are excluded from automatic cleanup. Import replaces the entire library and settings. Keep backups private and import only files you trust.
+  Setting retention to Forever leaves size and count limits active. When space runs low, copy or export to another drive. The next capture rechecks capacity.
+  Check Settings > About if JPEG XL or additional OCR languages fail to load. Extract the full package. For missing Visual C++ runtime files, see Repair help and choose x64.
+  A portable folder that cannot be written offers a memory-only session. For an installed copy, use Windows Installed apps to uninstall. Choose which app data to remove. Manage exported projects, backups and images separately.

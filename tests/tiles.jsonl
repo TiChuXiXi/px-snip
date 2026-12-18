@@ -1,0 +1,8 @@
+{"count": 1000, "tile": 64, "bytes_estimate": 18452215, "after_deleting_half": 9289039, "reads": 1500, "random_ms_p95": 0.3}
+{"count": 1000, "tile": 128, "bytes_estimate": 18053125, "after_deleting_half": 9080040, "reads": 1500, "random_ms_p95": 0.1632}
+{"count": 1000, "tile": 256, "bytes_estimate": 18367543, "after_deleting_half": 9216030, "reads": 1500, "random_ms_p95": 0.1978}
+{"count": 1000, "unique": 838, "whole": {"PNG": 18586993, "WEBP": 19466878}}
+{"count": 10000, "tile": 64, "bytes_estimate": 184532223, "after_deleting_half": 92895082, "reads": 15000, "random_ms_p95": 0.3086}
+{"count": 10000, "tile": 128, "bytes_estimate": 180514653, "after_deleting_half": 90787302, "reads": 15000, "random_ms_p95": 0.2308}
+{"count": 10000, "tile": 256, "bytes_estimate": 183652544, "after_deleting_half": 92164377, "reads": 15000, "random_ms_p95": 0.2053}
+{"count": 10000, "unique": 8380, "whole": {"PNG": 185877139, "WEBP": 194749180}}

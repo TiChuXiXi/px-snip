@@ -1,0 +1,180 @@
+px-snip 1.2 | 2026-12-18 | isolated Windows 11 x64 test processes
+Runs overlap. Durations must not be added together as continuous residence time.
+Working sets and handle counts are periodic process observations. The workload pauses between cycles.
+Images are synthetic. No user screenshots, text, library contents or absolute user paths are recorded.
+
+Run 1  Earlier development build. Archive, project replay, rollback, retention, motion and OCR.
+Matches current binaries by SHA-256   checks=False   app=False
+START 2026-12-18T18:04:37.3434084+08:00 duration 4763
+PASS uncommitted insert recovery
+PASS uncommitted migrate recovery
+PASS uncommitted collect recovery
+OCR cold 685.4ms  rows=5
+OCR warm n=30 median=98.3ms p95=115.5ms
+18:04:45 loops=1 memory=78MiB handles=393 cycle=307.7ms
+18:05:44 loops=13 memory=79MiB handles=392 cycle=319.3ms
+OCR idle release 60.2s
+18:06:38 loops=25 memory=83MiB handles=389 cycle=285.2ms
+18:07:41 loops=37 memory=82MiB handles=383 cycle=399.6ms
+18:08:46 loops=49 memory=84MiB handles=383 cycle=533.2ms
+18:09:50 loops=61 memory=86MiB handles=383 cycle=333.5ms
+18:10:55 loops=73 memory=83MiB handles=389 cycle=286.7ms
+18:11:59 loops=85 memory=82MiB handles=389 cycle=369.4ms
+18:13:04 loops=97 memory=85MiB handles=383 cycle=439.2ms
+18:14:09 loops=109 memory=92MiB handles=383 cycle=398.1ms
+18:15:13 loops=121 memory=85MiB handles=383 cycle=355.0ms
+18:16:18 loops=133 memory=85MiB handles=383 cycle=284.0ms
+18:17:22 loops=145 memory=83MiB handles=383 cycle=258.8ms
+18:18:27 loops=157 memory=83MiB handles=383 cycle=429.9ms
+18:19:32 loops=169 memory=85MiB handles=383 cycle=425.6ms
+18:20:37 loops=181 memory=86MiB handles=383 cycle=539.4ms
+18:21:42 loops=193 memory=85MiB handles=383 cycle=367.1ms
+18:22:46 loops=205 memory=89MiB handles=383 cycle=346.8ms
+18:23:52 loops=217 memory=83MiB handles=383 cycle=348.4ms
+18:24:56 loops=229 memory=87MiB handles=383 cycle=353.0ms
+18:26:00 loops=241 memory=89MiB handles=383 cycle=540.8ms
+18:27:06 loops=253 memory=87MiB handles=383 cycle=396.7ms
+18:28:11 loops=265 memory=84MiB handles=383 cycle=367.3ms
+18:29:16 loops=277 memory=91MiB handles=383 cycle=395.4ms
+18:30:21 loops=289 memory=89MiB handles=383 cycle=361.1ms
+18:31:26 loops=301 memory=90MiB handles=383 cycle=395.3ms
+18:32:31 loops=313 memory=86MiB handles=383 cycle=689.1ms
+18:33:36 loops=325 memory=86MiB handles=383 cycle=322.3ms
+18:34:41 loops=337 memory=86MiB handles=383 cycle=361.0ms
+18:35:45 loops=349 memory=85MiB handles=383 cycle=352.4ms
+18:36:49 loops=361 memory=85MiB handles=383 cycle=359.0ms
+18:37:54 loops=373 memory=87MiB handles=383 cycle=349.9ms
+18:38:59 loops=385 memory=82MiB handles=383 cycle=324.1ms
+18:40:04 loops=397 memory=83MiB handles=383 cycle=361.5ms
+18:41:09 loops=409 memory=79MiB handles=383 cycle=363.5ms
+18:42:14 loops=421 memory=81MiB handles=383 cycle=322.9ms
+18:43:18 loops=433 memory=78MiB handles=383 cycle=314.2ms
+18:44:22 loops=445 memory=77MiB handles=383 cycle=289.5ms
+18:45:26 loops=457 memory=78MiB handles=383 cycle=339.7ms
+18:46:31 loops=469 memory=78MiB handles=383 cycle=602.6ms
+18:47:36 loops=481 memory=80MiB handles=383 cycle=287.5ms
+18:48:40 loops=493 memory=79MiB handles=383 cycle=343.7ms
+18:49:44 loops=505 memory=81MiB handles=383 cycle=326.2ms
+18:50:49 loops=517 memory=75MiB handles=383 cycle=269.0ms
+18:51:53 loops=529 memory=78MiB handles=383 cycle=368.7ms
+18:52:57 loops=541 memory=77MiB handles=382 cycle=996.7ms
+18:54:01 loops=553 memory=78MiB handles=383 cycle=328.8ms
+18:55:05 loops=565 memory=78MiB handles=383 cycle=300.4ms
+18:56:09 loops=577 memory=75MiB handles=383 cycle=306.0ms
+18:57:13 loops=589 memory=81MiB handles=383 cycle=294.5ms
+18:58:18 loops=601 memory=78MiB handles=383 cycle=276.3ms
+18:59:21 loops=613 memory=79MiB handles=383 cycle=289.8ms
+19:00:26 loops=625 memory=78MiB handles=383 cycle=395.1ms
+19:01:30 loops=637 memory=77MiB handles=383 cycle=337.0ms
+19:02:34 loops=649 memory=76MiB handles=383 cycle=335.1ms
+19:03:37 loops=661 memory=79MiB handles=383 cycle=305.3ms
+19:04:41 loops=673 memory=79MiB handles=383 cycle=317.6ms
+19:05:46 loops=685 memory=77MiB handles=383 cycle=264.4ms
+19:06:50 loops=697 memory=77MiB handles=383 cycle=274.8ms
+19:07:54 loops=709 memory=77MiB handles=383 cycle=294.6ms
+19:08:58 loops=721 memory=77MiB handles=383 cycle=288.6ms
+19:10:03 loops=733 memory=71MiB handles=383 cycle=409.9ms
+19:11:07 loops=745 memory=77MiB handles=383 cycle=282.1ms
+19:12:10 loops=757 memory=78MiB handles=383 cycle=271.0ms
+19:13:14 loops=769 memory=81MiB handles=383 cycle=345.1ms
+19:14:19 loops=781 memory=75MiB handles=383 cycle=337.9ms
+19:15:25 loops=793 memory=78MiB handles=383 cycle=804.1ms
+19:16:28 loops=805 memory=75MiB handles=383 cycle=273.4ms
+19:17:32 loops=817 memory=78MiB handles=383 cycle=292.7ms
+19:18:36 loops=829 memory=75MiB handles=383 cycle=279.3ms
+19:19:40 loops=841 memory=76MiB handles=383 cycle=266.2ms
+19:20:44 loops=853 memory=76MiB handles=383 cycle=308.1ms
+19:21:48 loops=865 memory=78MiB handles=383 cycle=256.1ms
+19:22:52 loops=877 memory=74MiB handles=383 cycle=297.6ms
+19:23:56 loops=889 memory=77MiB handles=383 cycle=354.8ms
+PASS duration 4764s total=889 peak=94MiB peakHandles=395 median=321.5ms p95=556.6ms
+
+Run 2  Development build with the additional mesh, JXL, masking and pet checks.
+Matches current binaries by SHA-256   checks=False   app=False
+START 2026-12-18T18:52:54.2650638+08:00 duration 2242
+PASS uncommitted insert recovery
+PASS uncommitted migrate recovery
+PASS uncommitted collect recovery
+OCR cold 542.0ms  rows=5
+OCR warm n=30 median=37.9ms p95=45.4ms
+18:53:04 loops=1 memory=81MiB handles=396 cycle=261.5ms
+18:54:02 loops=13 memory=83MiB handles=395 cycle=160.0ms
+OCR idle release 60.1s
+18:54:51 loops=25 memory=84MiB handles=392 cycle=167.8ms
+18:55:54 loops=37 memory=84MiB handles=386 cycle=489.6ms
+18:56:57 loops=49 memory=85MiB handles=386 cycle=276.2ms
+18:58:02 loops=61 memory=86MiB handles=386 cycle=287.1ms
+18:59:07 loops=73 memory=85MiB handles=392 cycle=309.1ms
+19:00:11 loops=85 memory=85MiB handles=392 cycle=558.5ms
+19:01:15 loops=97 memory=86MiB handles=386 cycle=285.2ms
+19:02:20 loops=109 memory=86MiB handles=386 cycle=303.1ms
+19:03:24 loops=121 memory=86MiB handles=386 cycle=318.0ms
+19:04:28 loops=133 memory=86MiB handles=386 cycle=346.7ms
+19:05:32 loops=145 memory=90MiB handles=386 cycle=343.3ms
+19:06:37 loops=157 memory=86MiB handles=386 cycle=303.5ms
+19:07:42 loops=169 memory=91MiB handles=386 cycle=287.1ms
+19:08:45 loops=181 memory=90MiB handles=386 cycle=289.7ms
+19:09:51 loops=193 memory=90MiB handles=386 cycle=683.0ms
+19:10:55 loops=205 memory=90MiB handles=386 cycle=340.1ms
+19:11:59 loops=217 memory=90MiB handles=386 cycle=335.9ms
+19:13:03 loops=229 memory=91MiB handles=386 cycle=337.5ms
+19:14:08 loops=241 memory=91MiB handles=386 cycle=286.2ms
+19:15:14 loops=253 memory=91MiB handles=386 cycle=399.8ms
+19:16:19 loops=265 memory=91MiB handles=386 cycle=271.9ms
+19:17:22 loops=277 memory=91MiB handles=386 cycle=302.7ms
+19:18:26 loops=289 memory=90MiB handles=386 cycle=332.8ms
+19:19:30 loops=301 memory=90MiB handles=386 cycle=347.4ms
+19:20:34 loops=313 memory=91MiB handles=386 cycle=436.5ms
+19:21:39 loops=325 memory=90MiB handles=386 cycle=364.8ms
+19:22:43 loops=337 memory=91MiB handles=386 cycle=297.4ms
+19:23:47 loops=349 memory=91MiB handles=386 cycle=303.7ms
+19:24:51 loops=361 memory=90MiB handles=386 cycle=286.6ms
+19:25:56 loops=373 memory=93MiB handles=386 cycle=289.8ms
+19:26:59 loops=385 memory=91MiB handles=386 cycle=324.8ms
+19:28:03 loops=397 memory=90MiB handles=386 cycle=297.8ms
+19:29:07 loops=409 memory=91MiB handles=386 cycle=302.3ms
+19:30:10 loops=421 memory=91MiB handles=386 cycle=316.8ms
+PASS duration 2247s total=422 peak=100MiB peakHandles=398 median=293.5ms p95=589.4ms
+
+Run 3  Portable build before standalone preview and component diagnostics.
+Matches current binaries by SHA-256   checks=False   app=False
+START 2026-12-18T19:15:23.1704881+08:00 duration 815
+PASS uncommitted insert recovery
+PASS uncommitted migrate recovery
+PASS uncommitted collect recovery
+OCR cold 378.6ms  rows=5
+OCR warm n=30 median=38.7ms p95=52.6ms
+19:15:28 loops=1 memory=81MiB handles=396 cycle=219.9ms
+19:16:26 loops=13 memory=83MiB handles=395 cycle=143.0ms
+OCR idle release 60.5s
+19:17:10 loops=25 memory=85MiB handles=392 cycle=203.8ms
+19:18:13 loops=37 memory=85MiB handles=386 cycle=338.8ms
+19:19:17 loops=49 memory=85MiB handles=386 cycle=286.1ms
+19:20:20 loops=61 memory=85MiB handles=386 cycle=324.0ms
+19:21:25 loops=73 memory=85MiB handles=390 cycle=299.2ms
+19:22:29 loops=85 memory=85MiB handles=390 cycle=385.6ms
+19:23:33 loops=97 memory=85MiB handles=386 cycle=287.8ms
+19:24:36 loops=109 memory=102MiB handles=386 cycle=284.5ms
+19:25:40 loops=121 memory=85MiB handles=386 cycle=288.9ms
+19:26:44 loops=133 memory=85MiB handles=386 cycle=286.7ms
+19:27:47 loops=145 memory=89MiB handles=386 cycle=288.1ms
+19:28:51 loops=157 memory=90MiB handles=386 cycle=252.1ms
+PASS duration 819s total=158 peak=102MiB peakHandles=398 median=269.7ms p95=441.0ms
+
+Run 4  Final portable package. Standalone preview and component diagnostics included in its matching test build.
+Matches current binaries by SHA-256   checks=True   app=True
+START 2026-12-18T19:21:53.6570731+08:00 duration 390
+PASS uncommitted insert recovery
+PASS uncommitted migrate recovery
+PASS uncommitted collect recovery
+OCR cold 516.5ms  rows=5
+OCR warm n=30 median=33.9ms p95=42.7ms
+19:21:59 loops=1 memory=81MiB handles=396 cycle=204.6ms
+19:22:56 loops=13 memory=84MiB handles=395 cycle=147.2ms
+OCR idle release 60.5s
+19:23:41 loops=25 memory=81MiB handles=399 cycle=162.0ms
+19:24:43 loops=37 memory=85MiB handles=393 cycle=267.1ms
+19:25:46 loops=49 memory=85MiB handles=393 cycle=251.2ms
+19:26:49 loops=61 memory=85MiB handles=393 cycle=252.6ms
+19:27:53 loops=73 memory=85MiB handles=393 cycle=409.1ms
+PASS duration 391s total=78 peak=94MiB peakHandles=399 median=240.4ms p95=339.5ms

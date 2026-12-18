@@ -1,0 +1,439 @@
+px-snip 1.2  |  2026-12-18  |  Windows 11 x64 10.0.26300
+Portable archive tested in an isolated directory, packaged OCR subprocess, imported test models.
+Two 1920 x 1080 screens. Simulated negative origin and 150 percent scale in synthetic fixtures.
+WM_HOTKEY dispatched to the test process. No outside application received a paste or scroll.
+No OS clipboard replacement. The UI captures in this report use only synthetic input.
+
+FBC0FB7FA46A9317FA7A35587129389D46175273292B81BF78BD88359176EBA7  px-snip-Portable-x64.zip
+12E71825D16493101507F4BE60CE727C069D8E65CE8B03CBA67DE4BCE272FF7D  px-snip-Setup-x64.exe
+
+Native Rust release tests
+PASS tests::bounds
+PASS tests::overlap
+
+Portable checks
+PASS portable archive, 22 files
+PASS 启动、托盘、热键派发、跨屏覆盖和取消
+
+WPF and core assertions  382
+PASS report missing native and VC runtime files separately
+PASS all native components present
+PASS runtime errors distinguished from invalid images
+PASS preview contains every posture
+PASS select pet pose Idle
+PASS select pet pose Peek
+PASS select pet pose Wave
+PASS select pet pose Carry
+PASS select pet pose Read
+PASS select pet pose Recycle
+PASS select pet pose Press
+PASS select pet pose Sleep
+PASS select pet pose Drag
+PASS select pet pose Spin
+PASS select pet pose Nuzzle
+PASS select pet pose Groom
+PASS select pet pose Stretch
+PASS select pet pose Pounce
+PASS select pet pose Snap
+PASS companion
+PASS standalone pet preview without tray or storage
+PASS declined unwritable directory without fallback
+PASS session memory only
+PASS portable memory session leaves files untouched
+PASS interrupt migration prepare
+PASS atomic migration prepare
+PASS recovered migration pixel prepare
+PASS interrupt migration database
+PASS atomic migration database
+PASS recovered migration pixel database
+PASS interrupt migration settings
+PASS atomic migration settings
+PASS recovered migration pixel settings
+PASS interrupt migration commit
+PASS atomic migration commit
+PASS passive shadow behind 幻雾
+PASS shadow follows move 幻雾
+PASS shadow contrast falloff 幻雾
+PASS shadow hidden 幻雾
+PASS shadow off maximized 幻雾
+PASS shadow restored 幻雾
+PASS shadow released 幻雾
+PASS passive shadow behind 幽夜
+PASS shadow follows move 幽夜
+PASS shadow contrast falloff 幽夜
+PASS shadow hidden 幽夜
+PASS shadow off maximized 幽夜
+PASS shadow restored 幽夜
+PASS shadow released 幽夜
+PASS yarn reacts only to a local tap
+PASS yarn stays within reach through repeated impacts
+PASS articulated motion Idle
+PASS articulated motion Peek
+PASS articulated motion Wave
+PASS articulated motion Carry
+PASS articulated motion Read
+PASS articulated motion Recycle
+PASS articulated motion Press
+PASS articulated motion Sleep
+PASS articulated motion Drag
+PASS articulated motion Spin
+PASS articulated motion Nuzzle
+PASS articulated motion Groom
+PASS articulated motion Stretch
+PASS articulated motion Pounce
+PASS articulated motion Snap
+PASS distinct character poses
+PASS stroke forehead triggers nuzzle
+PASS read reaction
+PASS interrupt reaction
+PASS hidden stops animation
+PASS reduced motion releases all timers
+PASS disabled pet releases timers
+PASS constrained drag horizontal
+PASS bezier control without endpoint drift
+PASS polygon points and fill hit
+PASS northwest grip keeps opposite corner
+PASS ctrl selection toggles
+PASS rotated grip keeps opposite corner
+PASS cancel preserves redo
+PASS independent lens sampling
+PASS reframe retains objects and linked source
+PASS undo full reframe
+PASS type
+PASS rich text actual controls
+PASS range follows text insertion
+PASS rich scene identical after project reopen
+PASS advanced
+PASS T02 delete renumbers
+PASS T02 undo reopen change step 2 export JPEG60
+PASS distribute unequal widths by true gaps
+PASS no undo for repeated distribution
+PASS undo returns to clean project
+PASS preserve layer order despite reversed clicks
+PASS saved state restored after layer undo
+PASS repeated nudge moves selection
+PASS one undo reverses held arrow
+PASS rotated bottom alignment respects group
+PASS throw distinguishes release and hold
+PASS shake requires fresh reversals
+PASS drag pushes loose pins and respects locked pins
+Stack 774.00/0.00/False 668.74/0.00/False 562.74/0.00/False 456.74/0.00/False 350.74/0.00/False
+PASS five materials stack then sleep
+PASS point constrained 纸张
+PASS edge impulse 纸张
+PASS mesh settles 纸张
+PASS point constrained 玻璃
+PASS edge impulse 玻璃
+PASS mesh settles 玻璃
+PASS point constrained 橡皮
+PASS edge impulse 橡皮
+PASS mesh settles 橡皮
+PASS point constrained 便利贴
+PASS edge impulse 便利贴
+PASS mesh settles 便利贴
+PASS point constrained 果冻
+PASS edge impulse 果冻
+PASS mesh settles 果冻
+PASS five materials respond differently
+Peak offsets 6.92, 0.41, 11.03, 4.13, 15.16
+PASS real pin sheet running
+PASS paper
+PASS pause restores flat paper
+PASS folding
+PASS crumple complete
+PASS folded
+PASS unfold exact original
+PASS undo close restores folded state, lock and z-order
+PASS restart preserves pin flags
+PASS pin momentum and separation
+PASS pin locked collision
+PASS pin gravity stacking and sleep
+PASS material response
+PASS translated controls
+PASS toolbar settings validation
+PASS virtual desktop {Width=3840, Height=1080}
+PASS GDI BGRA
+PASS transparent PNG 0
+PASS transparent PNG 6
+PASS transparent PNG 9
+PASS JXL RGBA lossless roundtrip
+PASS JXL quality changes encoded pixels
+PASS PNG
+PASS JPEG
+PASS WebP
+PASS BMP
+PASS project objects
+PASS numeric path scale
+PASS crop keeps editable callouts
+PASS undo crop restores exact source
+PASS callout stable anchor
+PASS remove step
+PASS undo
+PASS pixels changed 矩形
+PASS pixels changed 椭圆
+PASS pixels changed 箭头
+PASS pixels changed 画笔
+PASS pixels changed 文字
+PASS pixels changed 序号
+PASS pixels changed 气泡
+PASS pixels changed 聚光
+PASS pixels changed 马赛克
+PASS pixels changed 遮挡
+PASS pixels changed 教程
+PASS pixels changed 放大镜
+PASS pixels changed 荧光笔
+PASS pixels changed 模糊
+PASS pixels changed 圆角矩形
+PASS pixels changed 三角形
+PASS pixels changed 星形
+PASS pixels changed 直线
+PASS pixels changed 虚线
+PASS pixels changed 双向箭头
+PASS pixels changed 曲线箭头
+PASS pixels changed 波浪线
+PASS pixels changed 手绘圈
+PASS pixels changed 标尺
+PASS pixels changed 贴纸
+PASS pixels changed 水印
+PASS pixels changed 图片
+PASS pixels changed 下划线
+PASS pixels changed 多边形
+PASS pixels changed 喷枪
+PASS pixels changed 折线
+PASS pixels changed 贝塞尔
+PASS pixels changed 钢笔
+PASS pixels changed 铅笔
+PASS pixels changed 马克笔
+PASS pixels changed 手绘箭头
+PASS pixels changed 图片水印
+PASS pixels changed 路径聚光
+PASS pixels changed 多边形聚光
+PASS pixels changed 圆
+PASS cancelled output keeps selection
+PASS release capture before starting archive
+PASS independent retry no duplicate file
+PASS clipboard bitmap and PNG
+PASS spotlight union
+PASS JPEG does not mutate base
+PASS reuse retention totals within allowance
+PASS limit still prunes oldest
+PASS invalidated totals protect favorite and prune expired row
+PASS private history skipped
+PASS content dedup
+PASS retention forecast
+PASS edit lease
+PASS protected favorite
+PASS transaction rollback
+PASS lossless compact + reopen
+PASS disk admission pause and resume
+PASS archive estimates use actual SQLite text encoding
+PASS idle pack escalates for cold images only
+PASS metadata alone cannot evict history
+PASS single oversize capture cannot evict old images
+PASS safe cache inventory
+PASS migration backup
+PASS OCR 截图工具 Hello 12345
+PASS OCR isolated process
+PASS private OCR worker released
+PASS model import and checksum
+PASS model OCR 截图工具 Hello 12345
+PASS traditional OCR model
+PASS cancelled OCR does not start worker
+PASS private OCR editable text
+PASS ocr-private
+PASS OCR merges edited rows with undo
+PASS OCR restores corrected rows after merge
+PASS OCR code indentation is idempotent
+PASS cancel OCR on close without data
+PASS edge color sample
+PASS distinct card 取色明信片
+PASS distinct card 深海胶片
+PASS distinct card 浏览器窗口
+PASS distinct card 手机样机
+PASS distinct card 拍立得
+PASS distinct card 纯净渐变
+PASS distinct card 毛玻璃
+PASS distinct card 扩散背景
+PASS distinct card 立体倾斜
+PASS distinct card 手绘贴纸
+PASS distinct card 纸胶带
+PASS distinct card 图钉
+PASS distinct card 桌面窗口
+PASS distinct card 平板样机
+PASS distinct card 显示器样机
+PASS distinct card 撕纸边缘
+PASS distinct card 画廊边框
+PASS effect changes pixels 1
+PASS effect changes pixels 2
+PASS effect changes pixels 3
+PASS effect changes pixels 4
+PASS effect changes pixels 5
+PASS effect changes pixels 6
+PASS effect changes pixels 7
+PASS effect changes pixels 8
+PASS effect changes pixels 9
+PASS effect changes pixels 10
+PASS effect changes pixels 11
+PASS effect changes pixels 12
+PASS effect changes pixels 13
+PASS effect changes pixels 14
+PASS effect changes pixels 15
+PASS effect changes pixels 16
+PASS effect changes pixels 17
+PASS effect changes pixels 18
+PASS effect changes pixels 21
+PASS effect changes pixels 22
+PASS effect changes pixels 23
+PASS eraser only affects brushed region
+PASS liquify reproducible strokes
+PASS mirror
+PASS cancel frozen effects preserves scene
+PASS snap and band
+PASS gradient horizontal
+PASS color formatting
+PASS corner fit and flat region
+PASS measurement locks axis
+PASS virtual coordinates and DPI
+PASS measure
+PASS three pictures five steps
+PASS number on enlarged figure
+PASS insert and reorder without z-order drift
+PASS six tutorial skins preserve source
+PASS Markdown navigation and safe text
+PASS Word bookmarks and images
+PASS PDF six step bookmarks plus three headings
+PASS tutorial
+PASS all tools have groups and vector icons
+PASS shelf-en
+PASS search all four arrow tools
+PASS keyboard palette picks non-default tool
+PASS appearance independent from project
+PASS format defaults
+PASS per-codec settings
+PASS legacy settings upgraded
+PASS batch previews every conflict
+PASS batch rejects path injection
+PASS batch
+PASS batch thumbnail survives rename
+PASS cancel batch keeps completed file
+PASS batch failure isolated and late conflict safe
+PASS batch originals unchanged
+PASS redaction flatten, no objects, source preserved
+PASS hidden mask rejected
+PASS repeated source effect rejected for redaction
+PASS stitch
+PASS cross page labels
+PASS linked guide index
+PASS diff excludes empty corners
+PASS identical images
+PASS compare
+PASS export
+PASS latest preview wins and cancel writes nothing
+PASS home
+PASS editor
+PASS inspector
+PASS settings-幻雾
+PASS settings-晴空
+PASS settings-幽夜
+PASS settings 截图
+PASS settings 快捷键
+PASS settings 存储
+PASS settings 实验室
+PASS settings 关于
+PASS history
+PASS tools
+PASS card
+PASS private pin skipped
+PASS pin click-through
+PASS recover through tray
+PASS native pin throw advances window
+PASS shared timer released on pause
+PASS pins
+PASS private pin excluded from undo
+PASS reopen regular pin
+PASS english
+PASS compact
+PASS editor-en
+PASS lab-en
+PASS history-en
+PASS tools-en
+PASS selection excludes toolbar
+PASS capture
+PASS one pixel at last corner
+PASS toolbar visible at 100 and 150 percent
+PASS simulated negative-origin selection with exact cross-screen pixels
+PASS scroll removes header and footer on three lossless frames
+PASS scroll pauses on repeated screen
+PASS scroll keeps all frames on uncertain overlap
+PASS scroll user seam override
+PASS stitch
+PASS 10000 rows first page 4 ms
+PASS viewport decodes 13 of 32
+PASS skip stale page
+PASS history-large
+PASS library page restored
+PASS dates
+PASS year and month tree
+PASS filter actual day
+PASS timeline reference overlay
+PASS timeline
+PASS LRU evicts oldest
+PASS cancel plan without deletion
+PASS first
+PASS achievement alerts off by default
+PASS achievement announced exactly once
+PASS hourly captures and savings
+PASS report
+PASS reset badges keeps annual totals
+PASS hidden achievements never prompt
+PASS motion frames 照片投递
+PASS motion frames 像素消散
+PASS motion frames 水波纹
+PASS motion frames 拍立得
+PASS motion frames 撕纸
+PASS motion frames 挖洞
+PASS motion frames 磁吸收纳
+PASS motion frames 星光快门
+PASS motion frames 魔法选区
+PASS replace effect
+PASS disable effect closes timer
+PASS local stats
+PASS opt out
+PASS clear totals only
+OK
+
+Second extraction under a path containing spaces, Chinese, Korean, Japanese and accented Latin characters
+PASS Unicode path, spaces, and packaged subprocess, 382 assertions
+PASS independent document and format readers under Unicode path
+
+Independent decoder and package verification
+PASS release SHA-256 and identical ZIP entries 22
+PASS djxl rgb (1060, 610) 2586400 bytes identical
+PASS djxl rgba (53, 39) 8268 bytes identical
+PASS GIF demo.gif (960, 640) 2 frames 1800 ms
+PASS GIF guide.gif (960, 640) 4 frames 1800 ms
+PASS GIF 取景灵猫.gif (356, 336) 455 frames 60 ms
+PASS PDF rendered 3 pages with 9 outline links
+PASS DOCX read 3 inline images and last label [(1060, 610), (1060, 610), (1060, 610)]
+PASS HTML local links and 3 embedded PNGs
+PASS Markdown 3 embedded PNGs and 9 internal links
+
+Uninstall helper and isolated NSIS installation tests
+PASS isolated selection 0000
+PASS isolated selection 0001
+PASS isolated selection 0010
+PASS isolated selection 0011
+PASS isolated selection 0100
+PASS isolated selection 0101
+PASS isolated selection 0110
+PASS isolated selection 0111
+PASS isolated selection 1000
+PASS isolated selection 1001
+PASS isolated selection 1010
+PASS isolated selection 1011
+PASS isolated selection 1100
+PASS isolated selection 1101
+PASS isolated selection 1110
+PASS isolated selection 1111
+PASS install, upgrade, uninstall, selected clean=False, preserved external files
+PASS install, upgrade, uninstall, selected clean=True, preserved external files

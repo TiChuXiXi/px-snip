@@ -1,0 +1,86 @@
+px-snip 1.2 | 2026-12-18 | Windows 11 x64 10.0.26300
+Core i9-12900 | 32 GiB RAM | Intel UHD Graphics 770 | AC power | 1920x1080 x 2
+The timed probe uses a fresh test process. The first sample is separate and does not imply empty OS caches.
+Hotkey readiness means the queue is listening. Database initialization is measured separately.
+The overlay timing starts with frozen synthetic pixels and excludes screen capture. The thumbnail timings exclude shell layout.
+The append test uses same-source records. A separate stress test was active. Working-set samples include test images.
+
+START 2026-12-18T19:21:52.3772173+08:00
+10001 initial retention ms=28.6
+OCR text 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1 / 截图工具 Hello Windows 12345 2 / 截图工具 Hello Windows 12345 3 / 截图工具 Hello Windows 12345 4
+19:21:57 sample=1 working=279MiB handles=394 size=202898 startup=249.8ms ocr=574.2ms
+19:22:00 sample=2 working=259MiB handles=393 size=202898 startup=510.2ms ocr=231.0ms
+19:22:03 sample=3 working=330MiB handles=393 size=202898 startup=213.1ms ocr=233.0ms
+19:22:05 sample=4 working=182MiB handles=393 size=202898 startup=87.2ms ocr=239.8ms
+19:22:07 sample=5 working=241MiB handles=393 size=202898 startup=144.2ms ocr=249.4ms
+19:22:09 sample=6 working=249MiB handles=393 size=202898 startup=87.7ms ocr=231.6ms
+19:22:12 sample=7 working=180MiB handles=393 size=202898 startup=116.3ms ocr=259.5ms
+19:22:14 sample=8 working=233MiB handles=393 size=202898 startup=113.0ms ocr=231.7ms
+19:22:16 sample=9 working=181MiB handles=393 size=202898 startup=89.2ms ocr=217.2ms
+19:22:18 sample=10 working=233MiB handles=393 size=202898 startup=90.5ms ocr=214.2ms
+19:22:20 sample=11 working=233MiB handles=393 size=202898 startup=89.3ms ocr=218.8ms
+19:22:22 sample=12 working=244MiB handles=395 size=202898 startup=86.7ms ocr=213.7ms
+19:22:24 sample=13 working=241MiB handles=395 size=202898 startup=94.0ms ocr=215.0ms
+19:22:27 sample=14 working=249MiB handles=395 size=202898 startup=90.1ms ocr=219.2ms
+19:22:29 sample=15 working=181MiB handles=395 size=202898 startup=90.9ms ocr=211.1ms
+19:22:31 sample=16 working=233MiB handles=395 size=202898 startup=88.5ms ocr=215.4ms
+19:22:33 sample=17 working=247MiB handles=395 size=202898 startup=98.8ms ocr=215.6ms
+19:22:35 sample=18 working=329MiB handles=395 size=202898 startup=88.0ms ocr=216.8ms
+19:22:37 sample=19 working=199MiB handles=395 size=202898 startup=86.8ms ocr=215.3ms
+19:22:40 sample=20 working=235MiB handles=395 size=202898 startup=85.6ms ocr=213.9ms
+19:22:42 sample=21 working=277MiB handles=395 size=202898 startup=96.4ms ocr=218.3ms
+19:22:44 sample=22 working=209MiB handles=395 size=202898 startup=97.6ms ocr=226.5ms
+19:22:46 sample=23 working=314MiB handles=395 size=202898 startup=101.3ms ocr=216.0ms
+19:22:48 sample=24 working=278MiB handles=395 size=202898 startup=94.5ms ocr=214.2ms
+19:22:51 sample=25 working=339MiB handles=395 size=202898 startup=105.6ms ocr=227.1ms
+19:22:53 sample=26 working=183MiB handles=392 size=202898 startup=89.6ms ocr=212.9ms
+19:22:55 sample=27 working=242MiB handles=392 size=202898 startup=97.3ms ocr=229.1ms
+19:22:57 sample=28 working=250MiB handles=392 size=202898 startup=134.3ms ocr=212.3ms
+19:22:59 sample=29 working=181MiB handles=392 size=202898 startup=107.2ms ocr=223.3ms
+19:23:02 sample=30 working=234MiB handles=392 size=202898 startup=142.5ms ocr=879.2ms
+19:23:05 sample=31 working=234MiB handles=392 size=202898 startup=460.0ms ocr=230.0ms
+startup cold=249.8ms warm=30 median=95.4ms p95=460.0ms
+startup launch cold=236.2ms warm=30 median=80.7ms p95=446.7ms
+startup config cold=6.9ms warm=30 median=6.9ms p95=7.6ms
+startup key cold=6.7ms warm=30 median=6.5ms p95=8.8ms
+startup storage cold=114.6ms warm=30 median=3.7ms p95=4.1ms
+startup DB ready cold=364.4ms warm=30 median=99.1ms p95=463.6ms
+first install cold=199.7ms warm=30 median=93.7ms p95=225.1ms
+first install launch cold=186.3ms warm=30 median=79.6ms p95=207.1ms
+first install config cold=7.3ms warm=30 median=7.3ms p95=8.2ms
+first install key cold=6.2ms warm=30 median=6.4ms p95=9.1ms
+first install storage cold=178.1ms warm=30 median=135.4ms p95=192.9ms
+first install DB ready cold=377.8ms warm=30 median=228.8ms p95=344.5ms
+OCR fresh worker cold=574.2ms warm=30 median=218.5ms p95=259.5ms
+OCR second call cold=36.4ms warm=30 median=36.2ms p95=39.1ms
+overlay 1920 cold=32.7ms warm=30 median=10.9ms p95=13.1ms
+overlay 3840 cold=61.6ms warm=30 median=39.6ms p95=47.4ms
+10001 rows index page cold=0.2ms warm=30 median=0.3ms p95=0.3ms
+13 visible thumbnails cold=5.6ms warm=30 median=4.9ms p95=6.0ms
+PNG 1080p cold=25.8ms warm=30 median=25.1ms p95=27.4ms
+decode 1080p cold=7.9ms warm=30 median=6.2ms p95=7.4ms
+read project cold=20.5ms warm=30 median=2.3ms p95=3.6ms
+append 800x300 with 10001 rows cold=128.8ms warm=30 median=144.0ms p95=245.1ms
+PASS performance n=31 time=75s reader-peak=73MiB app-peak=412MiB
+
+Supplemental bilingual scale study on synthetic strings, four font sizes and five recognition scales.
+font=15 factor=1 median=25.0ms   5 截圄工具 Hello Windows 12 5 0 / 截圄工具 Hello Windows 12 5 1
+font=15 factor=1.25 median=31.3ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=15 factor=1.5 median=44.9ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=15 factor=1.75 median=39.9ms   5 截图工具 H 0 Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=15 factor=2 median=45.6ms   5 截图工具 H 0 Windows 12M5 0 / 截图工具 H 0 Windows 12M5 1
+font=20 factor=1 median=24.6ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=20 factor=1.25 median=31.9ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=20 factor=1.5 median=37.5ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=20 factor=1.75 median=41.9ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=20 factor=2 median=47.9ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=29 factor=1 median=25.0ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=29 factor=1.25 median=33.0ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=29 factor=1.5 median=39.5ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=29 factor=1.75 median=46.4ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=29 factor=2 median=54.9ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=36 factor=1 median=28.1ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=36 factor=1.25 median=36.8ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=36 factor=1.5 median=42.0ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=36 factor=1.75 median=50.5ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1
+font=36 factor=2 median=58.4ms   5 截图工具 Hello Windows 12345 0 / 截图工具 Hello Windows 12345 1

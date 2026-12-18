@@ -1,0 +1,6 @@
+# Windows 桌面端共享排版，使长调用和嵌套回调易于检查。
+BasedOnStyle: Microsoft
+ColumnLimit: 126
+AllowShortFunctionsOnASingleLine: Empty
+SortIncludes: Never
+ReflowComments: Never

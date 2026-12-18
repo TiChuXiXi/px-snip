@@ -1,0 +1,18 @@
+# px-snip 的原生图像内核，无网络依赖。
+[package]
+name = "pxcore"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zune-core = "0.5.1"
+zune-jpegxl = "0.5.2"
+
+[profile.release]
+strip = true
+panic = "unwind"
+lto = true
+codegen-units = 1

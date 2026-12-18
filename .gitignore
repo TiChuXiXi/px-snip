@@ -1,0 +1,19 @@
+# 本机工具链、缓存、便携数据及可再生成的输出。
+.build/
+core/target/
+release/
+**/data/
+*.part
+*.user
+# 已逐文件展开且校验一致的原始需求归档，避免重复提交。
+/docs/px-snip-V1.0.zip
+# 运行和诊断副本只保留在本机。
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.pxbackup
+*.pxsnip
+*.traineddata
+__pycache__/
+*.pyc
